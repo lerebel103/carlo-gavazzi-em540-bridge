@@ -3,8 +3,8 @@ name = "em540-bridge"
 version = "0.3.0"
 requires-python = ">=3.14"
 dependencies = [
-    "paho-mqtt>=2.1.0",
-    "pymodbus>=3.16.1",
+    "paho-mqtt>=2.2.0",
+    "pymodbus>=3.16.2",
     "pyserial>=3.5",
     "PyYAML>=6.0.3",
     "uptime>=3.0.1",
@@ -12,10 +12,10 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ruff>=0.17.3",
+    "ruff>=0.17.6",
     "pytest>=9.2.0",
     "pytest-xdist>=3.8.0",
-    "hypothesis>=6.170.13",
+    "hypothesis>=6.170.23",
 ]
 
 [tool.ruff]
